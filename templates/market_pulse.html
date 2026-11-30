@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大盘情绪闸门</title>
+<style>
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:20px;background:#f5f6f8;color:#222}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:#888;font-size:13px;margin-bottom:18px}
+.tip{background:#eef6ff;border-left:4px solid #3498db;padding:12px 14px;border-radius:6px;font-size:13px;color:#1a4d7a;margin-bottom:18px}
+.grid{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}
+.card{background:#fff;border-radius:12px;padding:16px 20px;flex:1;min-width:150px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card .k{font-size:12px;color:#888}
+.card .v{font-size:28px;font-weight:700;margin-top:6px}
+.card .d{font-size:12px;color:#999;margin-top:4px}
+.signal{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:18px}
+.signal .badge{display:inline-block;padding:6px 16px;border-radius:20px;font-weight:700;font-size:15px;color:#fff}
+.signal p{margin:10px 0 0;font-size:14px;line-height:1.7;color:#444}
+.bar{height:26px;border-radius:6px;display:flex;overflow:hidden;margin-top:14px;box-shadow:inset 0 0 0 1px #eee}
+.bar .up{background:#e74c3c;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px}
+.bar .flat{background:#bdc3c7;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px}
+.bar .down{background:#27ae60;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px}
+.hist{background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);font-size:13px}
+.hist table{width:100%;border-collapse:collapse}
+.hist th,.hist td{padding:7px 8px;border-bottom:1px solid #f0f0f0}
+.hist th{color:#888;font-weight:600;text-align:left;font-size:12px}
+.rule{background:#fff8e6;border-left:4px solid #f39c12;padding:14px;border-radius:6px;font-size:13px;color:#7a5c00;line-height:1.8}
+.rule b{color:#c0392b}
+</style>
+</head>
+<body>
+<h1>大盘情绪闸门</h1>
+<div class="sub">全市场5100只实时统计 · 数据源腾讯行情 · 决策前先过这道闸</div>
+
+<div class="tip">
+用「涨跌家数」和「平均股价填坑」判断短期情绪拐点：<b>下跌家数多于上涨家数=情绪转弱</b>；<b>普涨到涨家数是跌家数3倍以上=情绪过热，追高危险</b>。
+</div>
+
+<div id="app">
+  <div class="grid" id="cards"></div>
+  <div class="signal" id="signalBox"></div>
+  <div class="hist" id="histBox"></div>
+  <div class="rule">
+  <b>怎么用：</b><br>
+  1. 情绪过热（涨跌比&gt;3）→ 别追高，尤其别追已涨停的<br>
+  2. 情绪转弱（下跌家数&gt;上涨家数）→ 减仓、观望<br>
+  3. 平均股价填坑完成 → 短期拐点临近，准备防守<br>
+  4. 情绪正常 → 按个股箱体纪律正常操作
+  </div>
+</div>
+
+<script>
+function pct(a,b){return b>0?(a/b*100):0}
+async function load(){
+  const r = await fetch('/api/market_pulse').then(x=>x.json());
+  if(r.code!==0){document.getElementById('signalBox').innerHTML='<p>数据获取失败</p>';return}
+  const d=r.data;
+  const color = d.signal==='情绪过热'?'#e74c3c':(d.signal==='情绪转弱'?'#27ae60':'#3498db');
+  document.getElementById('cards').innerHTML = `
+    <div class="card"><div class="k">上涨家数</div><div class="v" style="color:#e74c3c">${d.up}</div><div class="d">占比 ${pct(d.up,d.total).toFixed(1)}%</div></div>
+    <div class="card"><div class="k">下跌家数</div><div class="v" style="color:#27ae60">${d.down}</div><div class="d">占比 ${pct(d.down,d.total).toFixed(1)}%</div></div>
+    <div class="card"><div class="k">涨跌比</div><div class="v">${d.up_down_ratio}</div><div class="d">涨/跌</div></div>
+    <div class="card"><div class="k">平均股价</div><div class="v">${d.avg_price}</div><div class="d">中位数 ${d.median_price}</div></div>
+    <div class="card"><div class="k">填坑进度</div><div class="v" style="font-size:20px">${d.fill_pit||'-'}</div><div class="d">${d.avg_price_rebound_pct!=null?('低点反弹'+d.avg_price_rebound_pct+'%'):''}</div></div>
+  `;
+  const wu=pct(d.up,d.total), wf=pct(d.flat,d.total), wd=pct(d.down,d.total);
+  document.getElementById('signalBox').innerHTML = `
+    <div style="display:flex;align-items:center;gap:12px">
+      <span class="badge" style="background:${color}">${d.signal}</span>
+      <span style="color:#888;font-size:13px">${d.date} · 统计 ${d.total} 只</span>
+    </div>
+    <div class="bar">
+      <div class="up" style="width:${wu}%">${wu>8?'涨 '+d.up:''}</div>
+      <div class="flat" style="width:${wf}%">${wf>8?'平':''}</div>
+      <div class="down" style="width:${wd}%">${wd>8?'跌 '+d.down:''}</div>
+    </div>
+    <p>${d.note}</p>
+  `;
+  if(d.history && d.history.length){
+    let rows = d.history.slice(-10).reverse().map(h=>`<tr><td>${h.date}</td><td>${h.up}</td><td>${h.down}</td><td>${h.up_down_ratio||'-'}</td><td>${h.avg_price||'-'}</td><td>${h.signal||'-'}</td></tr>`).join('');
+    document.getElementById('histBox').innerHTML = `<div style="font-weight:600;margin-bottom:8px">近10日情绪轨迹</div>
+      <table><thead><tr><th>日期</th><th>涨</th><th>跌</th><th>涨跌比</th><th>平均股价</th><th>信号</th></tr></thead><tbody>${rows}</tbody></table>`;
+  }
+}
+load();
+</script>
+</body>
+</html>

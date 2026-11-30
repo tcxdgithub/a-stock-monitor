@@ -137,6 +137,42 @@ def index():
     resp.headers["Pragma"] = "no-cache"
     return resp
 
+@app.route("/market_scan")
+def market_scan():
+    resp = app.make_response(render_template("market_scan.html"))
+    resp.headers["Cache-Control"] = "no-store, no-cache, must-revalidate"
+    resp.headers["Pragma"] = "no-cache"
+    return resp
+
+@app.route("/market_pulse")
+def market_pulse_page():
+    resp = app.make_response(render_template("market_pulse.html"))
+    resp.headers["Cache-Control"] = "no-store, no-cache, must-revalidate"
+    resp.headers["Pragma"] = "no-cache"
+    return resp
+
+@app.route("/api/market_pulse")
+def api_market_pulse():
+    """全市场情绪闸门: 涨跌家数 + 平均股价填坑(读全市场统计文件)"""
+    import os as _os
+    base = _os.path.dirname(_os.path.abspath(__file__))
+    f = _os.path.join(base, "data", "market_sentiment.json")
+    hist_f = _os.path.join(base, "data", "market_sentiment_history.json")
+    if not _os.path.exists(f):
+        return jsonify({"code": 1, "msg": "请先运行 market_sentiment.py 生成全市场统计"})
+    try:
+        d = json.load(open(f, encoding="utf-8"))
+    except Exception as e:
+        return jsonify({"code": 1, "msg": f"读取失败: {e}"})
+    history = []
+    if _os.path.exists(hist_f):
+        try:
+            history = json.load(open(hist_f, encoding="utf-8"))[-30:]
+        except Exception:
+            history = []
+    d["history"] = history
+    return jsonify({"code": 0, "data": d})
+
 @app.route("/api/status")
 def status():
     return jsonify({"ready": _ready.is_set()})
@@ -3460,6 +3496,21 @@ def api_trading_decision():
     # 添加权重配置信息
     result["weight_preset"] = weight_preset
     result["weight_info"] = WEIGHT_PRESETS.get(weight_preset, {})
+    # 挂大盘情绪闸门(全市场涨跌家数), 决策前先看这道闸
+    try:
+        import os as _os
+        _f = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "market_sentiment.json")
+        if _os.path.exists(_f):
+            _m = json.load(open(_f, encoding="utf-8"))
+            result["market_gate"] = {
+                "date": _m.get("date"),
+                "signal": _m.get("signal"),
+                "up": _m.get("up"), "down": _m.get("down"),
+                "up_down_ratio": _m.get("up_down_ratio"),
+                "note": _m.get("note"),
+            }
+    except Exception:
+        pass
     return jsonify({"code": 0, "data": result})
 
 

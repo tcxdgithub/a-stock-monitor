@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全市场扫描漏斗 - 观察池</title>
+<style>
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:20px;background:#f5f6f8;color:#222}
+h1{font-size:22px;margin-bottom:4px}
+.sub{color:#888;font-size:13px;margin-bottom:16px}
+.funnel{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.step{background:#fff;border-radius:10px;padding:14px 18px;flex:1;min-width:130px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.step .n{font-size:26px;font-weight:700;color:#2c3e50}
+.step .t{font-size:12px;color:#888;margin-top:2px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);font-size:13px}
+th,td{padding:9px 10px;border-bottom:1px solid #eee;text-align:left;white-space:nowrap}
+th{background:#2c3e50;color:#fff;font-weight:600;position:sticky;top:0}
+tr:hover td{background:#f0f7ff}
+.note{margin-top:16px;background:#fff8e6;border-left:4px solid #f39c12;padding:12px 14px;font-size:13px;color:#7a5c00;border-radius:6px}
+.legend{margin:10px 0 16px;font-size:13px}
+.legend b{margin-right:16px}
+</style>
+</head>
+<body>
+<h1>全市场扫描漏斗 · 观察池</h1>
+<div class="sub">数据日期 2026-11-27 收盘 · 财务=腾讯行情+新浪财经(2025年报) · 更新于 2026-11-30</div>
+
+<div class="funnel">
+<div class="step"><div class="n">5565</div><div class="t">全A股</div></div>
+<div class="step"><div class="n">5098</div><div class="t">剔除ST/退市</div></div>
+<div class="step"><div class="n">4084</div><div class="t">成交额≥0.5亿</div></div>
+<div class="step"><div class="n">375</div><div class="t">A层(≥10亿&≥100亿)</div></div>
+<div class="step"><div class="n">271</div><div class="t">合格池(剔亏损/PE>100)</div></div>
+<div class="step"><div class="n">100</div><div class="t">观察池(A7/B23/C70)</div></div>
+</div>
+
+<div class="legend">
+<b style="color:#e74c3c">A级(15-17分)</b>
+<b style="color:#f39c12">B级(13-14分)</b>
+<b style="color:#7f8c8d">C级(10-12分)</b>
+打分=周线3+箱体2+估值2+动量1+流动性2+ROE3+净利增速2+营收增速1+股息2+毛利率2
+</div>
+
+<table>
+<thead><tr>
+<th>级</th><th>名称</th><th>代码</th><th>分</th><th>价</th><th>PE</th><th>ROE</th><th>毛利率</th><th>负债率</th><th>净利同比</th><th>股息</th><th>成交额</th><th>周线</th><th>箱体</th><th>20日</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>贵州茅台</td>
+<td>600519</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">1472.36</td>
+<td style="text-align:right">21.41</td>
+<td style="text-align:right">30.3</td>
+<td style="text-align:right">91.2</td>
+<td style="text-align:right">16.4</td>
+<td style="text-align:right;color:#c0392b">5.8</td>
+<td style="text-align:right">3.5</td>
+<td style="text-align:right">58亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>药明康德</td>
+<td>603259</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">153.99</td>
+<td style="text-align:right">18.07</td>
+<td style="text-align:right">27.3</td>
+<td style="text-align:right">47.6</td>
+<td style="text-align:right">22.2</td>
+<td style="text-align:right;color:#c0392b">8.4</td>
+<td style="text-align:right">1.3</td>
+<td style="text-align:right">60亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>安集科技</td>
+<td>688019</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">228.85</td>
+<td style="text-align:right">28.53</td>
+<td style="text-align:right">26.8</td>
+<td style="text-align:right">56.7</td>
+<td style="text-align:right">29.9</td>
+<td style="text-align:right;color:#c0392b">44.8</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">22亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>新易盛</td>
+<td>300502</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">226.84</td>
+<td style="text-align:right">20.87</td>
+<td style="text-align:right">52.1</td>
+<td style="text-align:right">47.8</td>
+<td style="text-align:right">30.2</td>
+<td style="text-align:right;color:#c0392b">15.7</td>
+<td style="text-align:right">0.3</td>
+<td style="text-align:right">269亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>美的集团</td>
+<td>000333</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">92.99</td>
+<td style="text-align:right">12.86</td>
+<td style="text-align:right">21.2</td>
+<td style="text-align:right">26.4</td>
+<td style="text-align:right">61.2</td>
+<td style="text-align:right;color:#c0392b">4.3</td>
+<td style="text-align:right">4.0</td>
+<td style="text-align:right">45亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>富瀚微</td>
+<td>300613</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">84.01</td>
+<td style="text-align:right">18.94</td>
+<td style="text-align:right">22.6</td>
+<td style="text-align:right">37.2</td>
+<td style="text-align:right">25.3</td>
+<td style="text-align:right;color:#c0392b">23.2</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">27亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#e74c3c">A</b></td>
+<td>分众传媒</td>
+<td>002027</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">5.27</td>
+<td style="text-align:right">12.75</td>
+<td style="text-align:right">21.8</td>
+<td style="text-align:right">70.5</td>
+<td style="text-align:right">27.7</td>
+<td style="text-align:right;color:#c0392b">0.2</td>
+<td style="text-align:right">4.5</td>
+<td style="text-align:right">11亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>东方财富</td>
+<td>300059</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">19.13</td>
+<td style="text-align:right">19.07</td>
+<td style="text-align:right">14.6</td>
+<td style="text-align:right">84.5</td>
+<td style="text-align:right">76.6</td>
+<td style="text-align:right;color:#c0392b">8.7</td>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">89亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>长川科技</td>
+<td>300604</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">200.62</td>
+<td style="text-align:right">55.33</td>
+<td style="text-align:right">23.8</td>
+<td style="text-align:right">55.1</td>
+<td style="text-align:right">51.0</td>
+<td style="text-align:right;color:#c0392b">19.2</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">60亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>长江电力</td>
+<td>600900</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">31.22</td>
+<td style="text-align:right">21.75</td>
+<td style="text-align:right">14.3</td>
+<td style="text-align:right">61.7</td>
+<td style="text-align:right">58.3</td>
+<td style="text-align:right;color:#c0392b">5.0</td>
+<td style="text-align:right">3.2</td>
+<td style="text-align:right">54亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>伊利股份</td>
+<td>600887</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">32.63</td>
+<td style="text-align:right">17.58</td>
+<td style="text-align:right">17.5</td>
+<td style="text-align:right">34.6</td>
+<td style="text-align:right">61.5</td>
+<td style="text-align:right;color:#c0392b">8.2</td>
+<td style="text-align:right">4.2</td>
+<td style="text-align:right">39亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>格力电器</td>
+<td>000651</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">40.26</td>
+<td style="text-align:right">9.79</td>
+<td style="text-align:right">16.5</td>
+<td style="text-align:right">29.8</td>
+<td style="text-align:right">61.7</td>
+<td style="text-align:right;color:#c0392b">4.6</td>
+<td style="text-align:right">7.4</td>
+<td style="text-align:right">22亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>迈瑞医疗</td>
+<td>300760</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">182.0</td>
+<td style="text-align:right">23.02</td>
+<td style="text-align:right">18.8</td>
+<td style="text-align:right">60.3</td>
+<td style="text-align:right">27.4</td>
+<td style="text-align:right;color:#c0392b">0.9</td>
+<td style="text-align:right">2.3</td>
+<td style="text-align:right">21亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>国电南瑞</td>
+<td>600406</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">24.81</td>
+<td style="text-align:right">30.43</td>
+<td style="text-align:right">15.8</td>
+<td style="text-align:right">25.8</td>
+<td style="text-align:right">42.7</td>
+<td style="text-align:right;color:#c0392b">7.1</td>
+<td style="text-align:right">2.5</td>
+<td style="text-align:right">14亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>百济神州</td>
+<td>688235</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">291.21</td>
+<td style="text-align:right">55.63</td>
+<td style="text-align:right">16.1</td>
+<td style="text-align:right">87.6</td>
+<td style="text-align:right">46.5</td>
+<td style="text-align:right;color:#c0392b">16.8</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">13亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>高德红外</td>
+<td>002414</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">10.89</td>
+<td style="text-align:right">18.9</td>
+<td style="text-align:right">23.0</td>
+<td style="text-align:right">56.3</td>
+<td style="text-align:right">35.5</td>
+<td style="text-align:right;color:#c0392b">10.7</td>
+<td style="text-align:right">0.9</td>
+<td style="text-align:right">11亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>石头科技</td>
+<td>688169</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">142.51</td>
+<td style="text-align:right">18.93</td>
+<td style="text-align:right">11.9</td>
+<td style="text-align:right">42.4</td>
+<td style="text-align:right">28.8</td>
+<td style="text-align:right;color:#c0392b">30.6</td>
+<td style="text-align:right">0.4</td>
+<td style="text-align:right">11亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>瑞芯微</td>
+<td>603893</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">211.72</td>
+<td style="text-align:right">50.46</td>
+<td style="text-align:right">29.1</td>
+<td style="text-align:right">41.9</td>
+<td style="text-align:right">21.5</td>
+<td style="text-align:right;color:#c0392b">18.4</td>
+<td style="text-align:right">0.7</td>
+<td style="text-align:right">44亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>生益电子</td>
+<td>688183</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">95.65</td>
+<td style="text-align:right">32.28</td>
+<td style="text-align:right">23.1</td>
+<td style="text-align:right">31.2</td>
+<td style="text-align:right">48.9</td>
+<td style="text-align:right;color:#c0392b">46.4</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">26亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>江苏银行</td>
+<td>600919</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">13.46</td>
+<td style="text-align:right">5.6</td>
+<td style="text-align:right">10.2</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">92.9</td>
+<td style="text-align:right;color:#c0392b">3.9</td>
+<td style="text-align:right">4.2</td>
+<td style="text-align:right">23亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>赤峰黄金</td>
+<td>600988</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">37.6</td>
+<td style="text-align:right">27.29</td>
+<td style="text-align:right">22.4</td>
+<td style="text-align:right">52.5</td>
+<td style="text-align:right">33.9</td>
+<td style="text-align:right;color:#c0392b">14.0</td>
+<td style="text-align:right">0.7</td>
+<td style="text-align:right">21亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>移远通信</td>
+<td>603236</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">85.65</td>
+<td style="text-align:right">21.54</td>
+<td style="text-align:right">16.6</td>
+<td style="text-align:right">17.4</td>
+<td style="text-align:right">59.7</td>
+<td style="text-align:right;color:#c0392b">42.0</td>
+<td style="text-align:right">0.9</td>
+<td style="text-align:right">16亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>海尔智家</td>
+<td>600690</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">22.05</td>
+<td style="text-align:right">10.25</td>
+<td style="text-align:right">14.0</td>
+<td style="text-align:right">26.7</td>
+<td style="text-align:right">57.4</td>
+<td style="text-align:right;color:#c0392b">6.3</td>
+<td style="text-align:right">4.0</td>
+<td style="text-align:right">15亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>金山办公</td>
+<td>688111</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">231.11</td>
+<td style="text-align:right">30.5</td>
+<td style="text-align:right">21.8</td>
+<td style="text-align:right">85.9</td>
+<td style="text-align:right">29.2</td>
+<td style="text-align:right;color:#c0392b">10.5</td>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">14亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>泸州老窖</td>
+<td>000568</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">78.63</td>
+<td style="text-align:right">15.31</td>
+<td style="text-align:right">12.2</td>
+<td style="text-align:right">86.6</td>
+<td style="text-align:right">23.0</td>
+<td style="text-align:right;color:#c0392b">2.0</td>
+<td style="text-align:right">7.3</td>
+<td style="text-align:right">12亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>奥士康</td>
+<td>002913</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">69.27</td>
+<td style="text-align:right">36.29</td>
+<td style="text-align:right">10.3</td>
+<td style="text-align:right">20.9</td>
+<td style="text-align:right">49.8</td>
+<td style="text-align:right;color:#c0392b">24.1</td>
+<td style="text-align:right">0.4</td>
+<td style="text-align:right">12亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>松发股份</td>
+<td>603268</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">177.95</td>
+<td style="text-align:right">20.37</td>
+<td style="text-align:right">34.9</td>
+<td style="text-align:right">20.4</td>
+<td style="text-align:right">80.9</td>
+<td style="text-align:right;color:#c0392b">15.9</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">11亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>巨人网络</td>
+<td>002558</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">18.83</td>
+<td style="text-align:right">9.3</td>
+<td style="text-align:right">20.4</td>
+<td style="text-align:right">91.0</td>
+<td style="text-align:right">18.7</td>
+<td style="text-align:right;color:#c0392b">0.2</td>
+<td style="text-align:right">5.2</td>
+<td style="text-align:right">10亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>德业股份</td>
+<td>605117</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">77.85</td>
+<td style="text-align:right">17.4</td>
+<td style="text-align:right">46.3</td>
+<td style="text-align:right">38.1</td>
+<td style="text-align:right">48.1</td>
+<td style="text-align:right;color:#c0392b">15.2</td>
+<td style="text-align:right">3.7</td>
+<td style="text-align:right">10亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#f39c12">B</b></td>
+<td>福耀玻璃</td>
+<td>600660</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">55.13</td>
+<td style="text-align:right">17.96</td>
+<td style="text-align:right">22.0</td>
+<td style="text-align:right">37.3</td>
+<td style="text-align:right">46.4</td>
+<td style="text-align:right;color:#c0392b">3.1</td>
+<td style="text-align:right">4.0</td>
+<td style="text-align:right">10亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中际旭创</td>
+<td>300308</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">516.15</td>
+<td style="text-align:right">20.5</td>
+<td style="text-align:right">27.4</td>
+<td style="text-align:right">42.0</td>
+<td style="text-align:right">30.2</td>
+<td style="text-align:right;color:#27ae60">-6.7</td>
+<td style="text-align:right">0.4</td>
+<td style="text-align:right">334亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>长鑫科技</td>
+<td>688825</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">36.93</td>
+<td style="text-align:right">14.24</td>
+<td style="text-align:right">54.2</td>
+<td style="text-align:right">41.0</td>
+<td style="text-align:right">54.2</td>
+<td style="text-align:right;color:#27ae60">-11.7</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">186亿</td>
+<td>数据不足</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>天孚通信</td>
+<td>300394</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">160.52</td>
+<td style="text-align:right">63.03</td>
+<td style="text-align:right">40.0</td>
+<td style="text-align:right">54.0</td>
+<td style="text-align:right">14.5</td>
+<td style="text-align:right;color:#c0392b">8.5</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">137亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>工业富联</td>
+<td>601138</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">44.74</td>
+<td style="text-align:right">16.49</td>
+<td style="text-align:right">27.9</td>
+<td style="text-align:right">7.0</td>
+<td style="text-align:right">63.4</td>
+<td style="text-align:right;color:#27ae60">-0.6</td>
+<td style="text-align:right">2.2</td>
+<td style="text-align:right">91亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>沪电股份</td>
+<td>002463</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">89.2</td>
+<td style="text-align:right">23.02</td>
+<td style="text-align:right">32.8</td>
+<td style="text-align:right">35.5</td>
+<td style="text-align:right">46.5</td>
+<td style="text-align:right;color:#c0392b">2.1</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">91亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中微公司</td>
+<td>688012</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">269.1</td>
+<td style="text-align:right">46.76</td>
+<td style="text-align:right">16.0</td>
+<td style="text-align:right">39.2</td>
+<td style="text-align:right">23.8</td>
+<td style="text-align:right;color:#c0392b">25.9</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">87亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国平安</td>
+<td>601318</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">55.01</td>
+<td style="text-align:right">7.73</td>
+<td style="text-align:right">9.4</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">89.8</td>
+<td style="text-align:right;color:#c0392b">4.2</td>
+<td style="text-align:right">5.0</td>
+<td style="text-align:right">47亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>同花顺</td>
+<td>300033</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">210.9</td>
+<td style="text-align:right">58.45</td>
+<td style="text-align:right">47.0</td>
+<td style="text-align:right">91.5</td>
+<td style="text-align:right">40.0</td>
+<td style="text-align:right;color:#c0392b">10.5</td>
+<td style="text-align:right">1.8</td>
+<td style="text-align:right">46亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>拓荆科技</td>
+<td>688072</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">547.37</td>
+<td style="text-align:right">49.34</td>
+<td style="text-align:right">20.3</td>
+<td style="text-align:right">35.0</td>
+<td style="text-align:right">64.1</td>
+<td style="text-align:right;color:#c0392b">34.2</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">44亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>恒瑞医药</td>
+<td>600276</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">48.87</td>
+<td style="text-align:right">35.14</td>
+<td style="text-align:right">13.3</td>
+<td style="text-align:right">86.2</td>
+<td style="text-align:right">11.6</td>
+<td style="text-align:right;color:#c0392b">0.8</td>
+<td style="text-align:right">0.4</td>
+<td style="text-align:right">26亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>莲花控股</td>
+<td>600186</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">9.61</td>
+<td style="text-align:right">39.06</td>
+<td style="text-align:right">18.3</td>
+<td style="text-align:right">27.4</td>
+<td style="text-align:right">50.2</td>
+<td style="text-align:right;color:#c0392b">16.5</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">24亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>乐鑫科技</td>
+<td>688018</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">164.67</td>
+<td style="text-align:right">52.35</td>
+<td style="text-align:right">14.6</td>
+<td style="text-align:right">46.6</td>
+<td style="text-align:right">11.1</td>
+<td style="text-align:right;color:#c0392b">25.1</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">24亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国移动</td>
+<td>600941</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">105.49</td>
+<td style="text-align:right">16.17</td>
+<td style="text-align:right">9.2</td>
+<td style="text-align:right">28.9</td>
+<td style="text-align:right">33.2</td>
+<td style="text-align:right;color:#c0392b">3.3</td>
+<td style="text-align:right">4.5</td>
+<td style="text-align:right">22亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>金 螳 螂</td>
+<td>002081</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">4.82</td>
+<td style="text-align:right">29.21</td>
+<td style="text-align:right">2.9</td>
+<td style="text-align:right">12.7</td>
+<td style="text-align:right">58.1</td>
+<td style="text-align:right;color:#c0392b">28.2</td>
+<td style="text-align:right">2.7</td>
+<td style="text-align:right">22亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国石油</td>
+<td>601857</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">12.51</td>
+<td style="text-align:right">11.02</td>
+<td style="text-align:right">11.3</td>
+<td style="text-align:right">21.6</td>
+<td style="text-align:right">36.4</td>
+<td style="text-align:right;color:#27ae60">-9.6</td>
+<td style="text-align:right">4.1</td>
+<td style="text-align:right">18亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>盐湖股份</td>
+<td>000792</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">22.64</td>
+<td style="text-align:right">10.05</td>
+<td style="text-align:right">25.1</td>
+<td style="text-align:right">57.9</td>
+<td style="text-align:right">14.2</td>
+<td style="text-align:right;color:#c0392b">4.1</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">18亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中远海控</td>
+<td>601919</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">17.48</td>
+<td style="text-align:right">6.51</td>
+<td style="text-align:right">14.2</td>
+<td style="text-align:right">20.0</td>
+<td style="text-align:right">41.4</td>
+<td style="text-align:right;color:#27ae60">-2.0</td>
+<td style="text-align:right">5.0</td>
+<td style="text-align:right">17亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>盛达资源</td>
+<td>000603</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">26.25</td>
+<td style="text-align:right">19.84</td>
+<td style="text-align:right">22.1</td>
+<td style="text-align:right">57.6</td>
+<td style="text-align:right">44.5</td>
+<td style="text-align:right;color:#c0392b">22.6</td>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">16亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国太保</td>
+<td>601601</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">32.42</td>
+<td style="text-align:right">6.43</td>
+<td style="text-align:right">13.4</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">89.4</td>
+<td style="text-align:right;color:#c0392b">5.7</td>
+<td style="text-align:right">4.8</td>
+<td style="text-align:right">14亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>南京银行</td>
+<td>601009</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">13.05</td>
+<td style="text-align:right">6.22</td>
+<td style="text-align:right">10.7</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">93.0</td>
+<td style="text-align:right;color:#c0392b">8.4</td>
+<td style="text-align:right">4.2</td>
+<td style="text-align:right">13亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>陕西煤业</td>
+<td>601225</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">27.22</td>
+<td style="text-align:right">11.6</td>
+<td style="text-align:right">19.6</td>
+<td style="text-align:right">29.1</td>
+<td style="text-align:right">41.8</td>
+<td style="text-align:right;color:#27ae60">-3.1</td>
+<td style="text-align:right">3.5</td>
+<td style="text-align:right">12亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国海油</td>
+<td>600938</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">30.97</td>
+<td style="text-align:right">9.27</td>
+<td style="text-align:right">16.4</td>
+<td style="text-align:right">51.5</td>
+<td style="text-align:right">26.7</td>
+<td style="text-align:right;color:#27ae60">-13.9</td>
+<td style="text-align:right">4.2</td>
+<td style="text-align:right">12亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>春风动力</td>
+<td>603129</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">307.0</td>
+<td style="text-align:right">17.54</td>
+<td style="text-align:right">25.3</td>
+<td style="text-align:right">26.9</td>
+<td style="text-align:right">59.8</td>
+<td style="text-align:right;color:#c0392b">8.0</td>
+<td style="text-align:right">1.4</td>
+<td style="text-align:right">11亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>山金国际</td>
+<td>000975</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">23.65</td>
+<td style="text-align:right">15.36</td>
+<td style="text-align:right">22.3</td>
+<td style="text-align:right">31.8</td>
+<td style="text-align:right">18.6</td>
+<td style="text-align:right;color:#c0392b">9.2</td>
+<td style="text-align:right">2.0</td>
+<td style="text-align:right">11亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>新华保险</td>
+<td>601336</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">52.91</td>
+<td style="text-align:right">5.56</td>
+<td style="text-align:right">18.5</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">94.1</td>
+<td style="text-align:right;color:#c0392b">5.3</td>
+<td style="text-align:right">5.2</td>
+<td style="text-align:right">11亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>宁德时代</td>
+<td>300750</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">215.89</td>
+<td style="text-align:right">11.61</td>
+<td style="text-align:right">22.7</td>
+<td style="text-align:right">26.3</td>
+<td style="text-align:right">61.9</td>
+<td style="text-align:right;color:#27ae60">-7.3</td>
+<td style="text-align:right">3.8</td>
+<td style="text-align:right">152亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>紫金矿业</td>
+<td>601899</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">24.85</td>
+<td style="text-align:right">8.62</td>
+<td style="text-align:right">33.6</td>
+<td style="text-align:right">27.7</td>
+<td style="text-align:right">51.6</td>
+<td style="text-align:right;color:#27ae60">-10.0</td>
+<td style="text-align:right">3.2</td>
+<td style="text-align:right">89亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>源杰科技</td>
+<td>688498</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">704.4</td>
+<td style="text-align:right">64.24</td>
+<td style="text-align:right">31.7</td>
+<td style="text-align:right">58.1</td>
+<td style="text-align:right">9.5</td>
+<td style="text-align:right;color:#c0392b">2.2</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">70亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>立讯精密</td>
+<td>002475</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">50.6</td>
+<td style="text-align:right">22.51</td>
+<td style="text-align:right">15.1</td>
+<td style="text-align:right">11.9</td>
+<td style="text-align:right">66.1</td>
+<td style="text-align:right;color:#c0392b">11.0</td>
+<td style="text-align:right">0.8</td>
+<td style="text-align:right">63亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>招商银行</td>
+<td>600036</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">42.58</td>
+<td style="text-align:right">6.91</td>
+<td style="text-align:right">11.1</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">90.2</td>
+<td style="text-align:right;color:#27ae60">-2.2</td>
+<td style="text-align:right">4.7</td>
+<td style="text-align:right">60亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国巨石</td>
+<td>600176</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">28.42</td>
+<td style="text-align:right">15.96</td>
+<td style="text-align:right">17.7</td>
+<td style="text-align:right">33.1</td>
+<td style="text-align:right">40.4</td>
+<td style="text-align:right;color:#c0392b">2.7</td>
+<td style="text-align:right">1.8</td>
+<td style="text-align:right">55亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>阳光电源</td>
+<td>300274</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">77.26</td>
+<td style="text-align:right">18.2</td>
+<td style="text-align:right">16.5</td>
+<td style="text-align:right">31.8</td>
+<td style="text-align:right">58.1</td>
+<td style="text-align:right;color:#c0392b">18.3</td>
+<td style="text-align:right">1.7</td>
+<td style="text-align:right">54亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>超声电子</td>
+<td>000823</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">22.56</td>
+<td style="text-align:right">28.6</td>
+<td style="text-align:right">6.8</td>
+<td style="text-align:right">17.3</td>
+<td style="text-align:right">36.2</td>
+<td style="text-align:right;color:#c0392b">31.2</td>
+<td style="text-align:right">0.8</td>
+<td style="text-align:right">38亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>崇达技术</td>
+<td>002815</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">16.79</td>
+<td style="text-align:right">23.96</td>
+<td style="text-align:right">7.1</td>
+<td style="text-align:right">21.1</td>
+<td style="text-align:right">25.5</td>
+<td style="text-align:right;color:#c0392b">8.0</td>
+<td style="text-align:right">0.8</td>
+<td style="text-align:right">35亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>兴业银行</td>
+<td>601166</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">20.13</td>
+<td style="text-align:right">5.26</td>
+<td style="text-align:right">7.8</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">91.8</td>
+<td style="text-align:right;color:#c0392b">2.4</td>
+<td style="text-align:right">5.3</td>
+<td style="text-align:right">29亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国神华</td>
+<td>601088</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">50.86</td>
+<td style="text-align:right">18.63</td>
+<td style="text-align:right">12.2</td>
+<td style="text-align:right">35.1</td>
+<td style="text-align:right">23.3</td>
+<td style="text-align:right;color:#27ae60">-2.2</td>
+<td style="text-align:right">4.0</td>
+<td style="text-align:right">28亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>海康威视</td>
+<td>002415</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">34.26</td>
+<td style="text-align:right">18.24</td>
+<td style="text-align:right">21.1</td>
+<td style="text-align:right">45.9</td>
+<td style="text-align:right">33.9</td>
+<td style="text-align:right;color:#27ae60">-0.8</td>
+<td style="text-align:right">3.8</td>
+<td style="text-align:right">23亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>TCL科技</td>
+<td>000100</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">5.04</td>
+<td style="text-align:right">16.2</td>
+<td style="text-align:right">9.6</td>
+<td style="text-align:right">13.2</td>
+<td style="text-align:right">64.2</td>
+<td style="text-align:right;color:#c0392b">12.0</td>
+<td style="text-align:right">1.7</td>
+<td style="text-align:right">23亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>鼎龙股份</td>
+<td>300054</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">62.05</td>
+<td style="text-align:right">52.16</td>
+<td style="text-align:right">17.9</td>
+<td style="text-align:right">50.9</td>
+<td style="text-align:right">39.2</td>
+<td style="text-align:right;color:#c0392b">14.9</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">21亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>睿创微纳</td>
+<td>688002</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">133.29</td>
+<td style="text-align:right">20.24</td>
+<td style="text-align:right">31.1</td>
+<td style="text-align:right">52.5</td>
+<td style="text-align:right">36.9</td>
+<td style="text-align:right;color:#27ae60">-3.8</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">20亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国中车</td>
+<td>601766</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">6.66</td>
+<td style="text-align:right">13.9</td>
+<td style="text-align:right">7.7</td>
+<td style="text-align:right">21.4</td>
+<td style="text-align:right">60.8</td>
+<td style="text-align:right;color:#c0392b">1.7</td>
+<td style="text-align:right">3.5</td>
+<td style="text-align:right">17亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>招商轮船</td>
+<td>601872</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">15.74</td>
+<td style="text-align:right">7.95</td>
+<td style="text-align:right">29.2</td>
+<td style="text-align:right">26.5</td>
+<td style="text-align:right">46.7</td>
+<td style="text-align:right;color:#27ae60">-11.1</td>
+<td style="text-align:right">2.4</td>
+<td style="text-align:right">16亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>杭州银行</td>
+<td>600926</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">17.43</td>
+<td style="text-align:right">5.44</td>
+<td style="text-align:right">11.8</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">93.1</td>
+<td style="text-align:right;color:#c0392b">1.8</td>
+<td style="text-align:right">4.2</td>
+<td style="text-align:right">13亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国核电</td>
+<td>601985</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">9.88</td>
+<td style="text-align:right">25.12</td>
+<td style="text-align:right">6.1</td>
+<td style="text-align:right">41.3</td>
+<td style="text-align:right">69.0</td>
+<td style="text-align:right;color:#c0392b">0.8</td>
+<td style="text-align:right">1.8</td>
+<td style="text-align:right">12亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>宝丰能源</td>
+<td>600989</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">20.1</td>
+<td style="text-align:right">7.72</td>
+<td style="text-align:right">29.5</td>
+<td style="text-align:right">35.9</td>
+<td style="text-align:right">46.3</td>
+<td style="text-align:right;color:#27ae60">-9.9</td>
+<td style="text-align:right">4.1</td>
+<td style="text-align:right">12亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>京沪高铁</td>
+<td>601816</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">5.32</td>
+<td style="text-align:right">18.22</td>
+<td style="text-align:right">6.4</td>
+<td style="text-align:right">46.9</td>
+<td style="text-align:right">20.1</td>
+<td style="text-align:right;color:#c0392b">2.3</td>
+<td style="text-align:right">1.8</td>
+<td style="text-align:right">12亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>招金黄金</td>
+<td>000506</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">13.36</td>
+<td style="text-align:right">39.68</td>
+<td style="text-align:right">34.7</td>
+<td style="text-align:right">40.2</td>
+<td style="text-align:right">49.6</td>
+<td style="text-align:right;color:#c0392b">6.9</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">11亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>华电新能</td>
+<td>600930</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">4.07</td>
+<td style="text-align:right">25.55</td>
+<td style="text-align:right">3.2</td>
+<td style="text-align:right">39.6</td>
+<td style="text-align:right">70.4</td>
+<td style="text-align:right;color:#c0392b">6.0</td>
+<td style="text-align:right">1.5</td>
+<td style="text-align:right">10亿</td>
+<td>多头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>胜宏科技</td>
+<td>300476</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">142.36</td>
+<td style="text-align:right">31.01</td>
+<td style="text-align:right">11.6</td>
+<td style="text-align:right">35.2</td>
+<td style="text-align:right">52.9</td>
+<td style="text-align:right;color:#c0392b">2.4</td>
+<td style="text-align:right">1.2</td>
+<td style="text-align:right">100亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>兆易创新</td>
+<td>603986</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">217.34</td>
+<td style="text-align:right">10.37</td>
+<td style="text-align:right">15.1</td>
+<td style="text-align:right">40.2</td>
+<td style="text-align:right">10.2</td>
+<td style="text-align:right;color:#27ae60">-15.7</td>
+<td style="text-align:right">0.3</td>
+<td style="text-align:right">90亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>生益科技</td>
+<td>600183</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">68.04</td>
+<td style="text-align:right">18.42</td>
+<td style="text-align:right">31.7</td>
+<td style="text-align:right">26.5</td>
+<td style="text-align:right">42.3</td>
+<td style="text-align:right;color:#27ae60">-21.8</td>
+<td style="text-align:right">1.2</td>
+<td style="text-align:right">86亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>北方华创</td>
+<td>002371</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">527.38</td>
+<td style="text-align:right">53.4</td>
+<td style="text-align:right">13.5</td>
+<td style="text-align:right">40.1</td>
+<td style="text-align:right">51.1</td>
+<td style="text-align:right;color:#c0392b">10.2</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">61亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中信证券</td>
+<td>600030</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">26.19</td>
+<td style="text-align:right">9.89</td>
+<td style="text-align:right">10.3</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">84.3</td>
+<td style="text-align:right;color:#c0392b">7.8</td>
+<td style="text-align:right">2.5</td>
+<td style="text-align:right">47亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>工商银行</td>
+<td>601398</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">9.1</td>
+<td style="text-align:right">8.52</td>
+<td style="text-align:right">8.8</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">92.0</td>
+<td style="text-align:right;color:#c0392b">4.0</td>
+<td style="text-align:right">3.5</td>
+<td style="text-align:right">46亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>联讯仪器</td>
+<td>688808</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">740.0</td>
+<td style="text-align:right">42.04</td>
+<td style="text-align:right">43.1</td>
+<td style="text-align:right">58.8</td>
+<td style="text-align:right">50.1</td>
+<td style="text-align:right;color:#27ae60">-15.7</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">45亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>三环集团</td>
+<td>300408</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">74.05</td>
+<td style="text-align:right">28.69</td>
+<td style="text-align:right">15.3</td>
+<td style="text-align:right">42.1</td>
+<td style="text-align:right">18.3</td>
+<td style="text-align:right;color:#27ae60">-6.5</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">43亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>佰维存储</td>
+<td>688525</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">130.96</td>
+<td style="text-align:right">5.33</td>
+<td style="text-align:right">68.4</td>
+<td style="text-align:right">21.4</td>
+<td style="text-align:right">64.5</td>
+<td style="text-align:right;color:#c0392b">0.1</td>
+<td style="text-align:right">0.5</td>
+<td style="text-align:right">38亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>洛阳钼业</td>
+<td>603993</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">12.67</td>
+<td style="text-align:right">8.46</td>
+<td style="text-align:right">31.8</td>
+<td style="text-align:right">23.9</td>
+<td style="text-align:right">50.3</td>
+<td style="text-align:right;color:#27ae60">-7.2</td>
+<td style="text-align:right">3.0</td>
+<td style="text-align:right">34亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>潍柴动力</td>
+<td>000338</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">19.95</td>
+<td style="text-align:right">12.13</td>
+<td style="text-align:right">13.5</td>
+<td style="text-align:right">21.5</td>
+<td style="text-align:right">64.3</td>
+<td style="text-align:right;color:#27ae60">-1.2</td>
+<td style="text-align:right">4.5</td>
+<td style="text-align:right">33亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>农业银行</td>
+<td>601288</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">7.86</td>
+<td style="text-align:right">8.72</td>
+<td style="text-align:right">9.1</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">93.4</td>
+<td style="text-align:right;color:#c0392b">5.1</td>
+<td style="text-align:right">3.3</td>
+<td style="text-align:right">32亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>宏景科技</td>
+<td>301396</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">115.45</td>
+<td style="text-align:right">59.7</td>
+<td style="text-align:right">15.9</td>
+<td style="text-align:right">21.3</td>
+<td style="text-align:right">76.4</td>
+<td style="text-align:right;color:#c0392b">13.2</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">31亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>深南电路</td>
+<td>002916</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">224.92</td>
+<td style="text-align:right">27.83</td>
+<td style="text-align:right">25.3</td>
+<td style="text-align:right">28.3</td>
+<td style="text-align:right">43.8</td>
+<td style="text-align:right;color:#27ae60">-3.5</td>
+<td style="text-align:right">1.1</td>
+<td style="text-align:right">30亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>交通银行</td>
+<td>601328</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">9.02</td>
+<td style="text-align:right">8.05</td>
+<td style="text-align:right">7.6</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">91.8</td>
+<td style="text-align:right;color:#c0392b">4.5</td>
+<td style="text-align:right">3.6</td>
+<td style="text-align:right">27亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>华海清科</td>
+<td>688120</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">217.85</td>
+<td style="text-align:right">83.6</td>
+<td style="text-align:right">10.6</td>
+<td style="text-align:right">41.8</td>
+<td style="text-align:right">43.2</td>
+<td style="text-align:right;color:#c0392b">33.3</td>
+<td style="text-align:right">0.1</td>
+<td style="text-align:right">27亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>平安银行</td>
+<td>000001</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">12.23</td>
+<td style="text-align:right">4.54</td>
+<td style="text-align:right">7.8</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">90.7</td>
+<td style="text-align:right;color:#c0392b">5.1</td>
+<td style="text-align:right">5.0</td>
+<td style="text-align:right">26亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>利通电子</td>
+<td>603629</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">62.35</td>
+<td style="text-align:right">17.67</td>
+<td style="text-align:right">36.7</td>
+<td style="text-align:right">24.8</td>
+<td style="text-align:right">69.0</td>
+<td style="text-align:right;color:#27ae60">-3.4</td>
+<td style="text-align:right">0.7</td>
+<td style="text-align:right">26亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中国银行</td>
+<td>601988</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">7.33</td>
+<td style="text-align:right">9.45</td>
+<td style="text-align:right">7.9</td>
+<td style="text-align:right">-</td>
+<td style="text-align:right">91.6</td>
+<td style="text-align:right;color:#c0392b">3.4</td>
+<td style="text-align:right">3.1</td>
+<td style="text-align:right">24亿</td>
+<td>多头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>行云科技</td>
+<td>300209</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">24.77</td>
+<td style="text-align:right">64.1</td>
+<td style="text-align:right">20.9</td>
+<td style="text-align:right">15.1</td>
+<td style="text-align:right">33.6</td>
+<td style="text-align:right;color:#c0392b">14.6</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">24亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>中钨高新</td>
+<td>000657</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">36.38</td>
+<td style="text-align:right">20.87</td>
+<td style="text-align:right">27.3</td>
+<td style="text-align:right">23.7</td>
+<td style="text-align:right">50.8</td>
+<td style="text-align:right;color:#c0392b">1.6</td>
+<td style="text-align:right">0.6</td>
+<td style="text-align:right">23亿</td>
+<td>空头</td>
+<td>中轨</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr><tr>
+<td><b style="color:#7f8c8d">C</b></td>
+<td>芯碁微装</td>
+<td>688630</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">251.16</td>
+<td style="text-align:right">59.84</td>
+<td style="text-align:right">9.4</td>
+<td style="text-align:right">40.2</td>
+<td style="text-align:right">25.9</td>
+<td style="text-align:right;color:#c0392b">17.7</td>
+<td style="text-align:right">0.2</td>
+<td style="text-align:right">23亿</td>
+<td>空头</td>
+<td>箱顶附近</td>
+<td style="text-align:right;color:#27ae60">+0.0%</td>
+</tr>
+</tbody>
+</table>
+
+<div class="note">
+<b>口径说明</b>：本表是<u>观察池（候选名单），不是买入信号</u>。筛选=技术面(周线趋势+箱体+动量)+估值(PE)+盈利质量(ROE)+商业模式(毛利率)+成长(净利/营收同比)+回报(股息)+流动性，全部可复算。
+财务来源：ROE/ROA/股息/增速=腾讯行情；毛利率/负债率=新浪财经2025年报。银行等金融股毛利率为空属正常(无此概念)。
+缺口：行业分类尚未接入。
+</div>
+</body>
+</html>
